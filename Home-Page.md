@@ -1,6 +1,6 @@
 # 📌 Home Page
 
-<details open>
+<details>
   <summary>📸 Images</summary>
 
   - 봄
@@ -25,7 +25,7 @@
 - 인증 메일을 수신하지 못하거나 인증에 실패할 경우 메일 재발송 가능
 - `ESC`, `ENTER`를 사용하여 진행 가능
 
-<details open>
+<details>
   <summary>📸 Images</summary>
 
   - 회원가입 창
@@ -57,7 +57,7 @@
 ## ✅Login
 이메일 인증 확인된 계정으로 로그인
 
-<details open>
+<details>
   <summary>📸 Images</summary>
 
 ![image](https://github.com/user-attachments/assets/c40bb237-2fbc-492d-bffb-6a024beefa4f)
