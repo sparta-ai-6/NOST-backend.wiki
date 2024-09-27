@@ -1,8 +1,7 @@
-# 📌Home Page
+# 📌 Home Page
 
-### 📸View
 <details open>
-  <summary>테마 별 이미지</summary>
+  <summary>📸 Images</summary>
 
   - 봄
 ![main page spring](https://github.com/user-attachments/assets/202fb5cb-d447-4994-a3fe-e24e23186ea7)
@@ -26,36 +25,40 @@
 - 인증 메일을 수신하지 못하거나 인증에 실패할 경우 메일 재발송 가능
 - `ESC`, `ENTER`를 사용하여 진행 가능
 
-### 📸View
 <details open>
-  <summary>image</summary>
+  <summary>📸 Images</summary>
 
   - 회원가입 창
+
     ![image](https://github.com/user-attachments/assets/b83f9494-36de-4ce4-9f71-ec929b5d5a87)
 
   - 회원가입 진행
-![image](https://github.com/user-attachments/assets/a1b4ae46-d732-42b6-b54b-f8145a818dee)
+
+    ![image](https://github.com/user-attachments/assets/a1b4ae46-d732-42b6-b54b-f8145a818dee)
 
   - 인증 메일 발송
-![image](https://github.com/user-attachments/assets/80a04a03-3221-4d62-8f92-69f0284d6111)
+
+    ![image](https://github.com/user-attachments/assets/80a04a03-3221-4d62-8f92-69f0284d6111)
 
   - 인증 URL
-![image](https://github.com/user-attachments/assets/769894b4-03e8-489b-b560-e6f899e37bf0)
+
+    ![image](https://github.com/user-attachments/assets/769894b4-03e8-489b-b560-e6f899e37bf0)
 
   - 메일 미인증 시 알림
-![image](https://github.com/user-attachments/assets/43c14f6b-e3a3-46b6-937e-e14853dc1b7f)
+
+    ![image](https://github.com/user-attachments/assets/43c14f6b-e3a3-46b6-937e-e14853dc1b7f)
 
   - 미인증 시 재전송
-![image](https://github.com/user-attachments/assets/f7a90697-f703-4868-b5b9-0c6d3fd2b4b3)
+
+    ![image](https://github.com/user-attachments/assets/f7a90697-f703-4868-b5b9-0c6d3fd2b4b3)
 
 </details>
 
 ## ✅Login
 이메일 인증 확인된 계정으로 로그인
 
-### 📸View
 <details open>
-  <summary>image</summary>
+  <summary>📸 Images</summary>
 
 ![image](https://github.com/user-attachments/assets/c40bb237-2fbc-492d-bffb-6a024beefa4f)
 
