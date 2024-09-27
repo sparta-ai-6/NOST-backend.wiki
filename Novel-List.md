@@ -15,23 +15,6 @@
 ## ✅ Novel Detail
 - 화면 좌측 : 제목, 작가, 좋아요, 평점, 소설 내용
 - 화면 우측 : `Comment Box` 다른 유저의 평가 및 의견 확인
-- 스크롤을 사용하여 소설을 읽을 수 있음List
-- 로그인 성공 시 이동하는 페이지
-- 다른 유저들이 작성한 소설을 확인
-- pagination을 통해 8개씩 확인
-- 좌측 상단의 정렬을 통해 최신순, 인기순(좋아요), 평점순으로 확인 가능
-- 제목, 작가, 좋아요 수, 평점, 작성일자 확인
-
-<details>
-  <summary>📸 Images</summary>
-
-![image](https://github.com/user-attachments/assets/c85d753c-3612-41b5-a6e7-ab6c7f6b3218)
-
-</details>
-
-## ✅ Novel Detail
-- 화면 좌측 : 제목, 작가, 좋아요, 평점, 소설 내용
-- 화면 우측 : `Comment Box` 다른 유저의 평가 및 의견 확인
 - 스크롤을 사용하여 소설을 읽을 수 있음
 - Comment는 작성자만 수정 삭제 가능
 - 좋아요는 toggle로 취소 가능
@@ -42,7 +25,12 @@
 <details>
   <summary>📸 Images</summary>
 
+- Prologue(화면 최상단)
+
 ![image](https://github.com/user-attachments/assets/93a70d23-a42e-4456-83e8-b568d3282e75)
+
+- Chapter
+
 ![image](https://github.com/user-attachments/assets/1d6d261c-e674-4969-8724-bcbd61d3a8ca)
 
 </details>
