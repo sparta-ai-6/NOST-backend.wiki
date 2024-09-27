@@ -3,8 +3,8 @@
 # Content
 
 ### 1. Home Page
-### 2. Novel List
-### 3. New Novel
+### 2. New Novel
+### 3. Novel List
 
 ---
 
